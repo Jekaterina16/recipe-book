@@ -1,3 +1,3 @@
 # Recipe book
 
-## Recipes
+## Recipe collection
