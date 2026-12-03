@@ -1,5 +1,9 @@
 # Recipe Book
 
-## Our Recipes
+
+## Recipe collection
+
 
 - [Apple Charlotte](recipes/apple-charlotte.md)
+
+
